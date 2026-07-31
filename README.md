@@ -10,7 +10,7 @@
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/igorlym/igorlym/main/src/nightcity.png" width="100%" alt="banner"/>
+  <img src="https://raw.githubusercontent.com/igorlym/igorlym/main/src/nightcity.gif" width="100%" alt="banner"/>
 </div>
 
 <div align="center">
@@ -43,8 +43,6 @@ status: Chasing the Moon
 ---
 
 ## `>>> SKILL_TREE`
-
-**Linguagens & Ferramentas**
 
 ![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00F0FF)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FCEE0A)
@@ -82,12 +80,12 @@ status: Chasing the Moon
 
 <div>
 
-<table>
+<table border="0" cellspacing="0" cellpadding="0" style="border:none;">
 <tr>
-<td width="55%">
+<td width="55%" style="border:none;">
 <img src="https://github-stats-extended.vercel.app/api?username=igorlym&custom_title=Netrunner's%20Level&show_icons=true&include_all_commits=true&theme=omni&hide_border=true&count_private=true" alt="stats graph" width="100%" />
 </td>
-<td width="45%">
+<td width="45%" style="border:none;">
 <img src="https://github-stats-extended.vercel.app/api/top-langs?username=igorlym&layout=compact&langs_count=4&theme=omni&hide_border=true&count_private=true" alt="languages graph" width="100%" />
 </td>
 </tr>
@@ -124,15 +122,4 @@ status: Chasing the Moon
 ### `// CONNECTION_TERMINATED`
 **`[ WAKE UP, SAMURAI. WE HAVE A REPO TO BUILD ]`**
 
-![Visitor Count](https://komarev.com/ghpvc/?username=igorlym&color=FCEE0A&style=for-the-badge&label=ACCESS+LOG)
-
 </div>
-
-
-
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/igorlym/igorlym/main/src/nightcity.gif" width="100%" alt="banner"/>
-</div>
-
-![nightcity gir](https://github.com/igorlym/igorlym/main/src/nightcity.gif)
