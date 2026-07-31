@@ -1,21 +1,7 @@
 <div align="center">
-  
-```
-██╗    ██╗███████╗██╗     ██╗      ██████╗ ██████╗ ███╗   ███╗███████╗
-██║    ██║██╔════╝██║     ██║     ██╔════╝██╔═══██╗████╗ ████║██╔════╝
-██║ █╗ ██║█████╗  ██║     ██║     ██║     ██║   ██║██╔████╔██║█████╗  
-██║███╗██║██╔══╝  ██║     ██║     ██║     ██║   ██║██║╚██╔╝██║██╔══╝  
-╚███╔███╔╝███████╗███████╗███████╗╚██████╗╚██████╔╝██║ ╚═╝ ██║███████╗
- ╚══╝╚══╝ ╚══════╝╚══════╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝     ╚═╝╚══════╝
-```
 
-<div align="center">
   <img src="https://raw.githubusercontent.com/igorlym/igorlym/main/src/nightcity.gif" width="100%" alt="banner"/>
-</div>
-
-<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Stalinist+One&size=17&pause=2000&color=36F797&center=true&vCenter=true&width=600&lines=Hello%2C+Night+City!" alt="Typing SVG"/>
-</div>
 
 ### `> IGOR_LYM.exe`
 **`[ NETRUNNER // DEV // ENGENHEIRO EM FORMAÇÃO ]`**
@@ -30,45 +16,62 @@
 
 ## `>>> BIO.dat`
 
+* Graduando em **Engenharia de Software** na Universidade de Brasília (UnB)
+* Interessado em desenvolver soluções robustas, escaláveis e bem estruturadas, com foco em **Backend**.
+* Atualmente aprofundando meus conhecimentos em **FrontEnd**, **SQL** e ferramentas **modernas** de desenvolvimento por meio de projetos acadêmicos e pessoais.
+
+<img align="right" width="240px" src="https://raw.githubusercontent.com/igorlym/igorlym/main/char.jpg" alt="David Netrunner"/>
+
+
 ```yaml
 nome: Igor Lima Carneiro
 formação: Engenharia de Software
-foco: Desenvolvimento Web
+foco: Desenvolvimento de Software
 localização: Brasil
 status: Chasing the Moon
 ```
 
-> *"Um netrunner de Night City."*
+> *> "Per Aspera Ad Astra."*
 
 ---
 
 ## `>>> SKILL_TREE`
 
+![VSCode](https://img.shields.io/badge/VSCode-000000?style=for-the-badge&logo=visualstudiocode&logoColor=00F0FF)
 ![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=00F0FF)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FCEE0A)
 ![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=FF003C)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FCEE0A)
 ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF003C)
 ![CSS3](https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css3&logoColor=00F0FF)
-![VSCode](https://img.shields.io/badge/VSCode-000000?style=for-the-badge&logo=visualstudiocode&logoColor=00F0FF)
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FCEE0A)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=ffffff)
-
 
 ---
 
 
-## `>>> ARQUIVOS_EM_DESTAQUE`
+## `>>> ARQUIVO_EM_DESTAQUE`
 
-<div align="center">
+<table border="0" cellspacing="0" cellpadding="0" style="border:none;">
+<tr>
+<td width="200" valign="middle" style="border:none;">
+<img width="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNGRjcnJ0enJzNXkyc2s4bWcxaHRkazY1M3MzMDk3bXVlczk0NHVtYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hSdHl0AZlFsaJHP5vP/giphy.gif" alt="red spaceship" />
+</td>
+<td valign="middle" style="border:none; padding-left: 20px;">
 
-<a href="https://github.com/igorlym/eda1-unb">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/pin/?username=igorlym&repo=eda1-unb&theme=dark&border_color=FCEE0A&title_color=FCEE0A&text_color=00F0FF"/>
-</a>
-<a href="https://github.com/igorlym/repo-2">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/pin/?username=igorlym&repo=repo-2&theme=dark&border_color=FCEE0A&title_color=FCEE0A&text_color=00F0FF"/>
-</a>
+### 🍽️ Nexus Gourmet
 
-</div>
+Sistema de gestão de pedidos para restaurantes, desenvolvido em equipe de 10 pessoas com metodologia ágil.
+
+- 🧾 Abertura de comanda e registro de pedidos pelo garçom
+- 👨‍🍳 Acompanhamento em tempo real pela cozinha
+- 💳 Fechamento de conta automatizado
+- 🛠️ React/Vite · Python/Flask · SQLAlchemy · MySQL
+
+[![Acessar Repositório](https://img.shields.io/badge/-ACESSAR%20REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/igorlym/projeto-MDS)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -84,7 +87,7 @@ status: Chasing the Moon
 <img align="middle" src="https://github-stats-extended.vercel.app/api?username=igorlym&custom_title=Netrunner's%20Level&show_icons=true&include_all_commits=true&theme=omni&hide_border=true&count_private=true" alt="stats graph" width="48%" />&nbsp;&nbsp;&nbsp;&nbsp;<img align="middle" src="https://github-stats-extended.vercel.app/api/top-langs?username=igorlym&layout=compact&langs_count=4&theme=omni&hide_border=true&count_private=true" alt="languages graph" width="40%" />
 </p>
 
-[![igorlym activity graph](https://github-readme-activity-graph.vercel.app/graph?username=igorlym&theme=merko&hide_border=true&area=true&bg_color=191622&line=FF003C&area_color=FF003C&point=00F0FF&title_color=00F0FF&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![igorlym activity graph](https://github-readme-activity-graph.vercel.app/graph?username=igorlym&theme=merko&hide_border=true&area=true&bg_color=191622&line=FF003C&area_color=FF003C&point=00F0FF&title_color=00F0FF&hide_title=true)](https://github.com/igorlym/github-readme-activity-graph)
 
 </div>
 
@@ -97,7 +100,11 @@ status: Chasing the Moon
 ## `>>> VISITOR'S_COUNTER`
 
 <div align="center">
-    <img src= "https://count.getloli.com/@igorlym?name=igorlym&theme=nixietube-1&padding=6&offset=0&align=center&scale=0.5&pixelated=1&darkmode=1" />
+
+<img src= "https://count.getloli.com/@igorlym?name=igorlym&theme=nixietube-1&padding=6&offset=0&align=center&scale=0.5&pixelated=1&darkmode=1" />
+
+<img width="50" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGd1bG1idHNjcDA5Z2dzanlld3pla3N0eGU0bm10cmgyejYybHc5aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/aGJw0QaCx04Wk/giphy.gif" alt="fox" />
+
 </div>
 
 ---
