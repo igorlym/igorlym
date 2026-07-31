@@ -109,6 +109,8 @@ Sistema de gestão de pedidos para restaurantes, desenvolvido em equipe de 10 pe
   <img width="50" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGd1bG1idHNjcDA5Z2dzanlld3pla3N0eGU0bm10cmgyejYybHc5aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/aGJw0QaCx04Wk/giphy.gif" alt="fox" />
 </div>
 
+</div>
+
 ---
 
 ## `>>> COMMS_CHANNEL`
