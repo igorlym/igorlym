@@ -20,7 +20,7 @@
 * Interessado em desenvolver soluções robustas, escaláveis e bem estruturadas, com foco em **Backend**.
 * Atualmente aprofundando meus conhecimentos em **FrontEnd**, **SQL** e ferramentas **modernas** de desenvolvimento por meio de projetos acadêmicos e pessoais.
 
-<img align="right" width="240px" src="https://raw.githubusercontent.com/igorlym/igorlym/main/char.jpg" alt="David Netrunner"/>
+<img align="right" width="180px" src="https://raw.githubusercontent.com/igorlym/igorlym/main/src/char.jpg" alt="David Netrunner"/>
 
 
 ```yaml
@@ -101,10 +101,12 @@ Sistema de gestão de pedidos para restaurantes, desenvolvido em equipe de 10 pe
 
 <div align="center">
 
-<img src= "https://count.getloli.com/@igorlym?name=igorlym&theme=nixietube-1&padding=6&offset=0&align=center&scale=0.5&pixelated=1&darkmode=1" />
+<div>
+  <img src= "https://count.getloli.com/@igorlym?name=igorlym&theme=nixietube-1&padding=6&offset=0&align=center&scale=0.5&pixelated=1&darkmode=1" />
+</div>
 
-<img width="50" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGd1bG1idHNjcDA5Z2dzanlld3pla3N0eGU0bm10cmgyejYybHc5aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/aGJw0QaCx04Wk/giphy.gif" alt="fox" />
-
+<div>
+  <img width="50" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGd1bG1idHNjcDA5Z2dzanlld3pla3N0eGU0bm10cmgyejYybHc5aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/aGJw0QaCx04Wk/giphy.gif" alt="fox" />
 </div>
 
 ---
