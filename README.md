@@ -80,16 +80,9 @@ status: Chasing the Moon
 
 <div>
 
-<table border="0" cellspacing="0" cellpadding="0" style="border:none;">
-<tr>
-<td width="55%" style="border:none;">
-<img src="https://github-stats-extended.vercel.app/api?username=igorlym&custom_title=Netrunner's%20Level&show_icons=true&include_all_commits=true&theme=omni&hide_border=true&count_private=true" alt="stats graph" width="100%" />
-</td>
-<td width="45%" style="border:none;">
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=igorlym&layout=compact&langs_count=4&theme=omni&hide_border=true&count_private=true" alt="languages graph" width="100%" />
-</td>
-</tr>
-</table>
+<p align="center">
+<img align="middle" src="https://github-stats-extended.vercel.app/api?username=igorlym&custom_title=Netrunner's%20Level&show_icons=true&include_all_commits=true&theme=omni&hide_border=true&count_private=true" alt="stats graph" width="48%" />&nbsp;&nbsp;&nbsp;&nbsp;<img align="middle" src="https://github-stats-extended.vercel.app/api/top-langs?username=igorlym&layout=compact&langs_count=4&theme=omni&hide_border=true&count_private=true" alt="languages graph" width="40%" />
+</p>
 
 [![igorlym activity graph](https://github-readme-activity-graph.vercel.app/graph?username=igorlym&theme=merko&hide_border=true&area=true&bg_color=191622&line=FF003C&area_color=FF003C&point=00F0FF&title_color=00F0FF&hide_title=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
